@@ -253,6 +253,11 @@ export default function App() {
           {/* Section 2: Podcast on Expat Issues, Parenting & Identity */}
           <section>
             <PodcastSection />
+            <section id="vadstena" dir="rtl" aria-labelledby="vadstena-title" className="mx-auto my-8 max-w-3xl rounded-xl border border-stone-200 p-6">
+              <h2 id="vadstena-title" className="text-xl font-bold">استمع إلى فادستينا <span lang="sv">(Vadstena)</span></h2>
+              <p className="my-3 text-stone-600">مقطع بالعربية من جولة رائد شهاب في المدينة · ١٠ ثوانٍ</p>
+              <audio className="w-full" aria-labelledby="vadstena-title" controls preload="none" src={import.meta.env.BASE_URL + 'audio/vadstena.m4a'} />
+            </section>
           </section>
 
           {/* Section 3: Community Events & Cultural Calendar in Stockholm */}
