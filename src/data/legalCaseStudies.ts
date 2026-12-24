@@ -146,7 +146,7 @@ export const LEGAL_CASE_STUDIES: LegalCaseStudy[] = [
       {
         nameSv: 'Arbetsdomstolen',
         nameAr: 'محكمة العمل السويدية',
-        url: 'https://www.domstol.se/arbetsdomstolen/',
+        url: 'https://arbetsdomstolen.se/',
       },
       {
         nameSv: 'Unionen fackförbund',
