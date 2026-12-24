@@ -27,7 +27,7 @@ export const DAILY_LEGAL_TIPS: DailyLegalTipItem[] = [
     officialSource: {
       nameSv: 'Sveriges Domstolar (Hyresnämnden)',
       nameAr: 'لجنة شؤون الإيجار بمحاكم السويد',
-      url: 'https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad/hyra-i-andra-hand/',
+      url: 'https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad-och-lokal/hyra-i-andra-hand/',
     },
   },
   {
@@ -57,7 +57,7 @@ export const DAILY_LEGAL_TIPS: DailyLegalTipItem[] = [
     officialSource: {
       nameSv: 'Kronofogden',
       nameAr: 'هيئة الجباية والتنفيذ السويدية',
-      url: 'https://kronofogden.se/forebygga-och-los-konflikter/for-privatpersoner/om-du-riskerar-att-bli-vrakt',
+      url: 'https://kronofogden.se/nagon-har-krav-mot-dig/du-har-fatt-ett-krav-forelaggande/hyresvarden-vill-vraka-dig',
     },
   },
   {
@@ -72,7 +72,7 @@ export const DAILY_LEGAL_TIPS: DailyLegalTipItem[] = [
     officialSource: {
       nameSv: 'Försäkringskassan',
       nameAr: 'مصلحة التأمينات الاجتماعية السويدية',
-      url: 'https://www.forsakringskassan.se/privatperson/foralder/vab',
+      url: 'https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar',
     },
   },
   {
@@ -102,7 +102,7 @@ export const DAILY_LEGAL_TIPS: DailyLegalTipItem[] = [
     officialSource: {
       nameSv: 'Arbetsdomstolen',
       nameAr: 'محكمة العمل السويدية',
-      url: 'https://www.domstol.se/arbetsdomstolen/',
+      url: 'https://arbetsdomstolen.se/',
     },
   },
   {
@@ -132,7 +132,7 @@ export const DAILY_LEGAL_TIPS: DailyLegalTipItem[] = [
     officialSource: {
       nameSv: 'Arbetsmiljöverket',
       nameAr: 'هيئة بيئة العمل السويدية',
-      url: 'https://www.av.se/arbetsmiljoarbete-och-inspektioner/lagar-och-regler-om-arbetsmiljo/arbetstidslagen/',
+      url: 'https://www.av.se/arbetsmiljoarbete-och-inspektioner/lagar-och-regler-om-arbetsmiljo/om-arbetstidslagen/',
     },
   },
 ];
